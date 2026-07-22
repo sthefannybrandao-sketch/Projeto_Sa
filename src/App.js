@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-       <p> bem vindo no via_CEP</p>
+       <p> bem! vindo no via_CEP</p>
       {registrar()}
       </header>
 
