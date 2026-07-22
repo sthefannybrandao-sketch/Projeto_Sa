@@ -1,0 +1,20 @@
+.formRegistro{
+    display:flex;
+    flex-direction: column;
+    text-align: center;
+}
+.labelRegistro{
+   padding-left: 130px;
+   text-align: center;
+}
+.inputRegistro{
+   width: 500px;
+    background-color: rgb(47, 64, 95);
+
+}
+.buttonRegistro{
+    width: 200px;
+    border-radius: 10px;
+    color: rgb(6, 7, 48);
+    text-align: center; 
+}
